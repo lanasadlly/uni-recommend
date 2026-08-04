@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: auth
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/auth}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:v847ql}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        default-schema: public
+  liquibase:
+    change-log: classpath:/db/changelog/master-changelog.yaml
+    default-schema: public
+jwt:
+    secret: ${JWT_SECRET:bvcdrtyuikjhgfdertyuioiuytresdcvhjkkjhgfdrtyuhgfgjj} # security key
+    expiration: ${JWT_EXPIRATION:86400000}  # 24 hours

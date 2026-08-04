@@ -1,0 +1,21 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/scripts/init-db-auth.sql
+  - include:
+      file: db/changelog/scripts/init-db-core.sql
+  - include:
+      file: db/changelog/scripts/insert-data-auth.sql
+  - include:
+      file: db/changelog/scripts/insert-data-core.sql
+  - include:
+      file: db/changelog/scripts/insert-test-data-core-1.sql
+  - include:
+      file: db/changelog/scripts/insert-test-data-core-2.sql
+  - include:
+      file: db/changelog/scripts/insert-test-data-core-3.sql
+  - include:
+      file: db/changelog/scripts/insert-test-data-core-4.sql
+  - include:
+      file: db/changelog/scripts/insert-test-data-core-5.sql
+  - include:
+      file: db/changelog/scripts/insert-test-data-core-6.sql

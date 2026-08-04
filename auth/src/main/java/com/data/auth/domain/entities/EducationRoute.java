@@ -1,0 +1,43 @@
+package com. data. auth. domain. entities;
+
+import jakarta. persistence. Id;
+import jakarta. persistence. Table;
+import jakarta. persistence. Column;
+import jakarta. persistence. Entity;
+import jakarta. persistence. GeneratedValue;
+import jakarta. persistence. GenerationType;
+
+import jakarta. validation. constraints. NotNull;
+import jakarta. validation. constraints. Size;
+
+import lombok. Getter;
+import lombok. Setter;
+
+@Getter
+@Setter
+@Entity
+@Table (name = "education_routes")
+public class EducationRoute
+{
+    @Id
+    @GeneratedValue (strategy = GenerationType. IDENTITY)
+    @Column
+    (
+        name = "id",
+        nullable = false,
+        unique = true,
+        updatable = false
+    )
+    private Long id;
+    
+    @NotNull
+    @Size (min = 1, max = 255)
+    @Column
+    (
+        name = "name",
+        nullable = false,
+        unique = true,
+        length = 255
+    )
+    private String name;
+}
